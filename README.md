@@ -45,7 +45,25 @@ Je hoeft alleen een woord te typen en op Enter te drukken.
 
 Je mag deze lijst gebruiken of zelf variëren:
 
-- weer  
+- weer
+- voetbal
+- de oorlog
+- carrefour
+- delhaize
+- de eekhoorn van de staat
+- is er een aarde rond mars
+- mars is de grootst planeet
+- hoe het best oefenen met een rekenmachiene
+- de bal is aan het rollen
+- water is na vuur belangrijk
+- citroen is een goed eauto
+- koe en schaap
+- de boerderij in geraardsbergen
+- het is echt erg met de jeugd gesteld
+- de yamaha is een goede auto maar geen motor
+- ik ben totaal niet verwacht op een feest
+- netflix
+- amazone is de beste streamer
 - nieuws  
 - maan  
 - film  
